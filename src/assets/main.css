@@ -1,0 +1,30 @@
+@import './base.css';
+
+body {
+  background: #f2f2f0;
+  font-family: 'DM Sans', sans-serif;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 500px 500px at 5% 5%, rgba(235, 100, 120, 0.15), transparent 60%),
+    radial-gradient(ellipse 400px 400px at 95% 10%, rgba(80, 100, 130, 0.12), transparent 60%),
+    radial-gradient(ellipse 350px 350px at 10% 90%, rgba(190, 140, 255, 0.12), transparent 60%),
+    radial-gradient(ellipse 300px 300px at 90% 85%, rgba(200, 100, 60, 0.1), transparent 60%);
+  filter: blur(60px);
+}
+
+#app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+  font-weight: normal;
+  position: relative;
+  z-index: 1;
+}
